@@ -1,0 +1,16 @@
+{
+  "model_path": "models/mistral/snapshots/2dcff66eac0c01dc50e4c41eea959968232187fe",
+  "quantization_bits": 4,
+  "cuda_device": 0,
+  "max_concurrent_tasks": 32,
+  "tasks_per_second": 8.0,
+  "memory_gb": 256,
+  "gpu_memory_gb": 11,
+  "preemption_threshold": 1.5,
+  "max_batch_size": 16,
+  "min_batch_size": 4,
+  "max_new_tokens": 100,
+  "temperature": 0.7,
+  "server_port": 8000,
+  "log_level": "INFO"
+}

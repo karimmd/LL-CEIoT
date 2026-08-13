@@ -1,0 +1,18 @@
+{
+  "model_path": "models/tinyllama/snapshots/fe8a4ea1ffedaf415f4da2f062534de366a451e6",
+  "use_cpu_inference": false,
+  "quantization_bits": 4,
+  "max_concurrent_tasks": 8,
+  "tasks_per_second": 2.0,
+  "memory_gb": 16,
+  "gpu_memory_gb": 5,
+  "cuda_device": 0,
+  "cpu_cores": 4,
+  "preemption_threshold": 1.2,
+  "max_batch_size": 8,
+  "min_batch_size": 2,
+  "max_new_tokens": 50,
+  "temperature": 0.8,
+  "server_port": 8001,
+  "log_level": "INFO"
+}
